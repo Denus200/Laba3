@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №3 - Галерея зображень</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Галерея зображень</h1>
+            <p class="subtitle">Лабораторна робота №3 - Використання DOM засобами JavaScript</p>
+        </header>
+
+        <div class="main-content">
+            <div class="gallery-section">
+                <h2>Зображення</h2>
+                <div class="gallery" id="gallery">
+                    <div class="gallery-item" data-id="1">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&h=300&fit=crop" 
+                             alt="Гірський пейзаж" 
+                             class="gallery-image">
+                        <div class="item-controls">
+                            <button class="btn-up" title="Перемістити вище">▲ Вище</button>
+                            <button class="btn-down" title="Перемістити нижче">▼ Нижче</button>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-id="2">
+                        <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=400&h=300&fit=crop" 
+                             alt="Лісова стежка" 
+                             class="gallery-image">
+                        <div class="item-controls">
+                            <button class="btn-up" title="Перемістити вище">▲ Вище</button>
+                            <button class="btn-down" title="Перемістити нижче">▼ Нижче</button>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-id="3">
+                        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=400&h=300&fit=crop" 
+                             alt="Озеро на заході сонця" 
+                             class="gallery-image">
+                        <div class="item-controls">
+                            <button class="btn-up" title="Перемістити вище">▲ Вище</button>
+                            <button class="btn-down" title="Перемістити нижче">▼ Нижче</button>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-id="4">
+                        <img src="https://images.unsplash.com/photo-1511593358241-7eea1f3c84e5?w=400&h=300&fit=crop" 
+                             alt="Пустельні дюни" 
+                             class="gallery-image">
+                        <div class="item-controls">
+                            <button class="btn-up" title="Перемістити вище">▲ Вище</button>
+                            <button class="btn-down" title="Перемістити нижче">▼ Нижче</button>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item" data-id="5">
+                        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=400&h=300&fit=crop" 
+                             alt="Вершини в хмарах" 
+                             class="gallery-image">
+                        <div class="item-controls">
+                            <button class="btn-up" title="Перемістити вище">▲ Вище</button>
+                            <button class="btn-down" title="Перемістити нижче">▼ Нижче</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="editor-section">
+                <h2>Редагування зображення</h2>
+                <div class="editor-panel" id="editorPanel">
+                    <p class="info-text">Оберіть зображення для редагування</p>
+
+                    <div class="editor-form" id="editorForm" style="display: none;">
+                        <div class="form-group">
+                            <label for="imageWidth">Ширина (px):</label>
+                            <input type="number" id="imageWidth" min="100" max="800" step="10">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="imageHeight">Висота (px):</label>
+                            <input type="number" id="imageHeight" min="100" max="800" step="10">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="borderWidth">Товщина рамки (px):</label>
+                            <input type="number" id="borderWidth" min="0" max="20" step="1">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="altText">Альтернативний текст:</label>
+                            <input type="text" id="altText" placeholder="Опис зображення">
+                        </div>
+
+                        <button class="btn-reset" id="resetBtn">Скинути налаштування</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Лабораторна робота №3 | Варіант №2 | 2025</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
